@@ -1,0 +1,28 @@
+{
+  "name": "@informar/web",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --port 3000",
+    "build": "next build",
+    "start": "next start --port 3000",
+    "lint": "next lint",
+    "typecheck": "tsc --noEmit",
+    "test": "echo web tests pending"
+  },
+  "dependencies": {
+    "@informar/content": "workspace:*",
+    "@informar/seo": "workspace:*",
+    "@informar/supabase": "workspace:*",
+    "@informar/types": "workspace:*",
+    "@informar/ui": "workspace:*",
+    "framer-motion": "^11.11.11",
+    "next": "^15.0.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.2",
+    "@types/react-dom": "^19.0.2"
+  }
+}

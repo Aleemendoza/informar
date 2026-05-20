@@ -1,0 +1,10 @@
+{
+  "name": "@informar/ui",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "main": "src/index.tsx",
+  "dependencies": {
+    "react": "^19.0.0"
+  }
+}
